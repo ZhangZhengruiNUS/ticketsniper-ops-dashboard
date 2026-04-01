@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>📊 运行复盘 - 未开战</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: #1e1e1e; color: #e0e0e0; margin: 0; padding: 20px; }
+        .header { border-bottom: 3px solid #e53935; padding-bottom: 15px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end; }
+        h1 { margin: 0; color: #ffffff; }
+        .meta-info { color: #aaa; font-size: 0.9em; }
+        .meta-info.time-base { color: #17a2b8; font-size: 0.85em; margin-top: 4px; }
+        .container { display: flex; gap: 20px; height: 75vh; }
+        .panel { flex: 1; background: #2d2d2d; border-radius: 8px; padding: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); display: flex; flex-direction: column; }
+        .panel h3 { margin-top: 0; color: #e53935; border-bottom: 1px solid #444; padding-bottom: 10px; }
+        .video-box { flex: 1; display: flex; justify-content: center; align-items: center; background: #000; border-radius: 6px; overflow: hidden; }
+        img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        textarea { flex: 1; width: 100%; background: #121212; color: #4caf50; border: none; padding: 15px; font-family: Consolas, monospace; font-size: 14px; resize: none; box-sizing: border-box; border-radius: 6px; outline: none; }
+        .no-data { color: #777; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div>
+            <h1>📊 TicketSniper 运行复盘</h1>
+            <div class="meta-info">演出：<b>未开战</b></div>
+            <div class="meta-info time-base">时间基准：电脑时间</div>
+        </div>
+        <div class="meta-info">归档时间：20260329_122307</div>
+    </div>
+    <div class="container">
+        <div class="panel">
+            <h3>📸 过程回放</h3>
+            <div class="video-box"><div class="no-data">未捕捉到视觉记录</div></div>
+        </div>
+        <div class="panel">
+            <h3>📜 毫秒级时序日志</h3>
+            <textarea readonly>【时间基准】本报告时间戳（日志、GIF 帧 T±）均基于电脑时间。
+[12:22:35.162] 🕒 [系统校时] 启动时自动尝试同步 Windows 时间...
+[12:22:35.228] ✅ [系统校时] 已触发 Windows 时间同步。
+[12:22:36.781] 
+✅ 设备连通 [Android]，正在测算底层硬件通信延迟...
+[12:22:40.037] ⚡ [弹道测算]: 电脑至手机单程指令耗时约 38 毫秒
+[12:22:40.330] ⏱️ [双时钟校准]: 手机与电脑时间差约 1.89 秒（电脑快于手机）
+[12:22:40.335] ℹ️ [界面补偿]: 默认关闭手机本地时钟补偿，本次仅记录时差用于复盘。
+[12:22:40.973] 
+📡 [时空同步]: 正在向阿里主服务器发送高频探测包...
+[12:22:42.615] 🔎 [对时探测] 第1次 RTT=1641ms 偏移=-149ms 源=h5api.m.taobao.com
+[12:22:51.402] ❌ 对时失败，请检查电脑网络: h5api 异常: HTTPSConnectionPool(host='h5api.m.taobao.com', port=443): Max retries exceeded with url: /h5/mtop.common.gettimestamp/1.0/?jsv=2.4.11&appKey=12574478&t=0&sign=&api=mtop.common.getTimestamp&v=%2A&type=jsonp&dataType=jsonp&callback=cb&data=%7B%7D (Caused by ConnectTimeoutError(<HTTPSConnection(host='h5api.m.taobao.com', port=443) at 0x22326e061d0>, 'Connection to h5api.m.taobao.com timed out. (connect timeout=3.0)')) | legacy 异常: HTTPConnectionPool(host='api.m.taobao.com', port=80): Max retries exceeded with url: /rest/api3.do?api=mtop.common.getTimestamp (Caused by ConnectTimeoutError(<HTTPConnection(host='api.m.taobao.com', port=80) at 0x22326e64130>, 'Connection to api.m.taobao.com timed out. (connect timeout=3.0)'))
+[12:23:01.945] 
+📡 [时空同步]: 正在向阿里主服务器发送高频探测包...
+[12:23:03.479] 🔎 [对时探测] 第1次 RTT=1525ms 偏移=-195ms 源=h5api.m.taobao.com
+[12:23:06.527] 🔎 [对时探测] 第2次 RTT=3043ms 偏移=419ms 源=h5api.m.taobao.com
+</textarea>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>📊 运行复盘 - 合肥·杨丞琳《房间里的大象》巡回演唱会-合肥站</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: #1e1e1e; color: #e0e0e0; margin: 0; padding: 20px; }
+        .header { border-bottom: 3px solid #e53935; padding-bottom: 15px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end; }
+        h1 { margin: 0; color: #ffffff; }
+        .meta-info { color: #aaa; font-size: 0.9em; }
+        .meta-info.time-base { color: #17a2b8; font-size: 0.85em; margin-top: 4px; }
+        .container { display: flex; gap: 20px; height: 75vh; }
+        .panel { flex: 1; background: #2d2d2d; border-radius: 8px; padding: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); display: flex; flex-direction: column; }
+        .panel h3 { margin-top: 0; color: #e53935; border-bottom: 1px solid #444; padding-bottom: 10px; }
+        .video-box { flex: 1; display: flex; justify-content: center; align-items: center; background: #000; border-radius: 6px; overflow: hidden; }
+        img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        textarea { flex: 1; width: 100%; background: #121212; color: #4caf50; border: none; padding: 15px; font-family: Consolas, monospace; font-size: 14px; resize: none; box-sizing: border-box; border-radius: 6px; outline: none; }
+        .no-data { color: #777; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div>
+            <h1>📊 TicketSniper 运行复盘</h1>
+            <div class="meta-info">演出：<b>合肥·杨丞琳《房间里的大象》巡回演唱会-合肥站</b></div>
+            <div class="meta-info time-base">时间基准：电脑时间 | 手机与电脑差约 0.16 秒（电脑快于手机）</div>
+        </div>
+        <div class="meta-info">归档时间：20260331_131813</div>
+    </div>
+    <div class="container">
+        <div class="panel">
+            <h3>📸 过程回放</h3>
+            <div class="video-box"><img src="Replay.gif" alt="过程回放"></div>
+        </div>
+        <div class="panel">
+            <h3>📜 毫秒级时序日志</h3>
+            <textarea readonly>【时间基准】本报告时间戳（日志、GIF 帧 T±）均基于电脑时间。
+【手机与电脑时间差】约 0.16 秒（电脑快于手机）
+[13:17:48.810] 🕒 [系统校时] 启动时自动尝试同步 Windows 时间...
+[13:17:48.852] ✅ [系统校时] 已触发 Windows 时间同步。
+[13:17:49.906] 
+✅ 设备连通 [Android]，正在测算底层硬件通信延迟...
+[13:17:50.011] ⚡ [弹道测算]: 电脑至手机单程指令耗时约 52 毫秒
+[13:17:50.260] ⏱️ [双时钟校准]: 手机与电脑时间差约 0.16 秒（电脑快于手机）
+[13:17:50.261] ℹ️ [界面补偿]: 默认关闭手机本地时钟补偿，本次仅记录时差用于复盘。
+[13:17:50.865] 
+📡 [时空同步]: 正在向阿里主服务器发送高频探测包...
+[13:17:50.974] 🔎 [对时探测] 第1次 RTT=104ms 偏移=20ms 源=h5api.m.taobao.com | HTTP Date≈-422ms
+[13:17:51.035] 🔎 [对时探测] 第2次 RTT=59ms 偏移=-4ms 源=h5api.m.taobao.com | HTTP Date≈494ms
+[13:17:51.097] 🔎 [对时探测] 第3次 RTT=52ms 偏移=-4ms 源=h5api.m.taobao.com | HTTP Date≈428ms
+[13:17:51.097] 🧾 [对时样本] 源=h5api.m.taobao.com RTT=104ms 偏移=20ms | 源=h5api.m.taobao.com RTT=59ms 偏移=-4ms | 源=h5api.m.taobao.com RTT=52ms 偏移=-4ms
+[13:17:51.100] 🧭 [对时汇总] 采信 3/3 个低RTT样本，稳健偏移=-4ms | 样本离散=24ms | 基准源=h5api.m.taobao.com（低RTT稳健聚合）
+[13:17:51.141] 🧪 [网络校时交叉验证] HTTP Date 中位偏移≈428ms（秒级，仅交叉验证） | 与毫秒源差值 432ms | 离散 916ms
+[13:17:51.282] ✅ [绝对锚定] 阿里误差: -4ms | 硬件提前量: 52ms | 界面补偿: 0ms | 时间源: h5api.m.taobao.com（低RTT稳健聚合）
+[13:17:51.284] 🎯 [参数写入] 已应用综合误差补偿 48 毫秒。
+[13:17:51.941] 
+📡 [全自动侦测雷达] 启动！正在解析大麦底层数据...
+[13:17:52.650] 👁️ 发现时间节点源数据: [03月31日 13:18开抢]
+[13:17:53.128] 🔍 启动底层坐标智能校准...
+[13:17:53.764] ✅ 战前解析完美收官！数据已全部装填完毕。
+[13:17:53.782] ⚡ 系统将在 1.5 秒后自动挂载狙击引擎并进入静默蹲守...
+[13:17:55.670] 🔧 [初始化] ADB 点击已就绪 (坐标: 1026, 2594)
+[13:17:55.746] 🎯 已锁定目标: 【合肥·杨丞琳《房间里的大象》巡回演唱会-合肥站】 | 开抢时间: 2026-03-31 13:17:59.952
+[13:17:55.746] ⏳ 引擎进入等待阶段...
+[13:17:55.980] 📸 [回放记录] 已启用截图序列模式（通道: ADB）。
+[13:17:56.970] 
+⚡ [流程切换] 到达 T-3s T-2982ms，启动实时状态机
+[13:17:56.971] 
+🕵️ 引擎进入状态机模式，开始高频监控 UI 变化...
+[13:17:56.993] [时间轴] 进入状态机 T-2959ms
+[13:17:57.217] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:57.402] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:57.555] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:57.705] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:57.854] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:57.988] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:58.022] 🧭 [墙钟计划] 名义强制首击计划点 T+130ms | 来源=wallclock_t+150_force (epoch_ms=1774934278022)
+[13:17:58.180] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:58.307] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:58.452] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:58.645] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:58.818] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:58.968] ⏳ [倒计时监控] 倒计时组件锁定中...
+[13:17:58.988] 🎞️ [录制提帧] 临界窗口帧间隔=30ms T-963ms (epoch_ms=1774934278988)
+[13:17:59.406] 
+🎯 [临界监视] 进入倒计时切换监视窗（T-550ms ~ T+50ms） T-545ms (epoch_ms=1774934279406)
+[13:18:00.054] ⏱️ [二段兜底] T+50ms 倒计时仍在场，追加短等 80ms T+103ms (epoch_ms=1774934280054)
+[13:18:00.093] 🧭 [墙钟计划] 实际进入强制首击 T+142ms | 相对计划漂移 +12ms | 来源=wallclock_t+150_force (epoch_ms=1774934280093)
+[13:18:00.109] 🧪 [微保护] 首击来源 wallclock_t+150_force，启用预约纠偏观察窗（非阻塞） (epoch_ms=1774934280109)
+[13:18:00.125] 📈 [轻查询耗时] 兜底直发 次数=12 平均=47.9ms 峰值=71.0ms (epoch_ms=1774934280125)
+[13:18:00.110] 🖱️ [首击触发](wallclock_t+150_force) 到达目标时刻 T+159ms，开始执行首轮点击 (epoch_ms=1774934280110)
+[13:18:00.157] 🛰️ [首击下发] ADB shell tap×5 已提交 T+205ms (epoch_ms=1774934280157)
+[13:18:00.277] [首点] 完成时刻 T+326ms，主线程耗时 0.121s
+[13:18:00.320] 📐 [首击时机] 电脑 T+326ms | 手机视角约 T+169ms
+[13:18:00.330] 🧩 [关键XML] 已抓取 first_shot -> debug_xml_first_shot_epoch_1774934280110.xml (epoch_ms=1774934280110)
+[13:18:00.334] 📊 [首击汇总] 已执行 5 次点击，主线程耗时 0.121s
+[13:18:00.409] 👁️ [切换观测] 首次观测到倒计时消失 T+457ms | 来源=post_t+120_probe (epoch_ms=1774934280409)
+[13:18:00.414] ⏰ [墙钟兜底] 到达 T+130ms，强制首击 T+462ms (epoch_ms=1774934280414)
+[13:18:01.710] 🌪️ [加载等待] 页面转场中，执行保守推进
+[13:18:02.410] 🎞️ [录制恢复] 已过临界窗，帧间隔恢复为 100ms T+2459ms (epoch_ms=1774934282410)
+[13:18:03.191] 🌪️ [加载等待] 页面转场中，执行保守推进
+[13:18:04.615] ℹ️ [微保护] 预约纠偏观察窗结束（2.5s，来源=wallclock_t+150_force） (epoch_ms=1774934284614)
+[13:18:04.747] 🌪️ [加载等待] 页面转场中，执行保守推进
+[13:18:06.337] 🌪️ [加载等待] 页面转场中，执行保守推进
+[13:18:08.001] 🌪️ [加载等待] 页面转场中，执行保守推进
+[13:18:10.038] 🌪️ [加载等待] 页面转场中，执行保守推进
+[13:18:11.902] 🌪️ [加载等待] 页面转场中，执行保守推进
+[13:18:13.408] 🌪️ [加载等待] 页面转场中，执行保守推进
+</textarea>
+        </div>
+    </div>
+</body>
+</html>

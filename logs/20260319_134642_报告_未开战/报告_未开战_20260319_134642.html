@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>📊 运行复盘 - 未开战</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: #1e1e1e; color: #e0e0e0; margin: 0; padding: 20px; }
+        .header { border-bottom: 3px solid #e53935; padding-bottom: 15px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end; }
+        h1 { margin: 0; color: #ffffff; }
+        .meta-info { color: #aaa; font-size: 0.9em; }
+        .meta-info.time-base { color: #17a2b8; font-size: 0.85em; margin-top: 4px; }
+        .container { display: flex; gap: 20px; height: 75vh; }
+        .panel { flex: 1; background: #2d2d2d; border-radius: 8px; padding: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); display: flex; flex-direction: column; }
+        .panel h3 { margin-top: 0; color: #e53935; border-bottom: 1px solid #444; padding-bottom: 10px; }
+        .video-box { flex: 1; display: flex; justify-content: center; align-items: center; background: #000; border-radius: 6px; overflow: hidden; }
+        img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        textarea { flex: 1; width: 100%; background: #121212; color: #4caf50; border: none; padding: 15px; font-family: Consolas, monospace; font-size: 14px; resize: none; box-sizing: border-box; border-radius: 6px; outline: none; }
+        .no-data { color: #777; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div>
+            <h1>📊 TicketSniper 运行复盘</h1>
+            <div class="meta-info">演出：<b>未开战</b></div>
+            <div class="meta-info time-base">时间基准：电脑时间</div>
+        </div>
+        <div class="meta-info">归档时间：20260319_134642</div>
+    </div>
+    <div class="container">
+        <div class="panel">
+            <h3>📸 过程回放</h3>
+            <div class="video-box"><div class="no-data">未捕捉到视觉记录</div></div>
+        </div>
+        <div class="panel">
+            <h3>📜 毫秒级时序日志</h3>
+            <textarea readonly>【时间基准】本报告时间戳（日志、GIF 帧 T±）均基于电脑时间。
+[13:46:32.077] 
+📡 [时空同步]: 正在向阿里主服务器发送高频探测包...
+[13:46:32.110] ❌ 对时失败，请检查电脑网络: HTTPConnectionPool(host='api.m.taobao.com', port=80): Max retries exceeded with url: /rest/api3.do?api=mtop.common.getTimestamp (Caused by NameResolutionError("HTTPConnection(host='api.m.taobao.com', port=80): Failed to resolve 'api.m.taobao.com' ([Errno 11001] getaddrinfo failed)"))
+</textarea>
+        </div>
+    </div>
+</body>
+</html>

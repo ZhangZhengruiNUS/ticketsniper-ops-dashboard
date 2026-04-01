@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>📊 运行复盘 - 未开战</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: #1e1e1e; color: #e0e0e0; margin: 0; padding: 20px; }
+        .header { border-bottom: 3px solid #e53935; padding-bottom: 15px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end; }
+        h1 { margin: 0; color: #ffffff; }
+        .meta-info { color: #aaa; font-size: 0.9em; }
+        .meta-info.time-base { color: #17a2b8; font-size: 0.85em; margin-top: 4px; }
+        .container { display: flex; gap: 20px; height: 75vh; }
+        .panel { flex: 1; background: #2d2d2d; border-radius: 8px; padding: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); display: flex; flex-direction: column; }
+        .panel h3 { margin-top: 0; color: #e53935; border-bottom: 1px solid #444; padding-bottom: 10px; }
+        .video-box { flex: 1; display: flex; justify-content: center; align-items: center; background: #000; border-radius: 6px; overflow: hidden; }
+        img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        textarea { flex: 1; width: 100%; background: #121212; color: #4caf50; border: none; padding: 15px; font-family: Consolas, monospace; font-size: 14px; resize: none; box-sizing: border-box; border-radius: 6px; outline: none; }
+        .no-data { color: #777; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div>
+            <h1>📊 TicketSniper 运行复盘</h1>
+            <div class="meta-info">演出：<b>未开战</b></div>
+            <div class="meta-info time-base">时间基准：电脑时间</div>
+        </div>
+        <div class="meta-info">归档时间：20260329_185952</div>
+    </div>
+    <div class="container">
+        <div class="panel">
+            <h3>📸 过程回放</h3>
+            <div class="video-box"><div class="no-data">未捕捉到视觉记录</div></div>
+        </div>
+        <div class="panel">
+            <h3>📜 毫秒级时序日志</h3>
+            <textarea readonly>【时间基准】本报告时间戳（日志、GIF 帧 T±）均基于电脑时间。
+[18:58:53.022] 🕒 [系统校时] 启动时自动尝试同步 Windows 时间...
+[18:58:53.078] ✅ [系统校时] 已触发 Windows 时间同步。
+[18:58:53.184] ❌ 设备连接失败: Can't find any android device/emulator
+[18:59:03.807] 🕒 [系统校时] 启动时自动尝试同步 Windows 时间...
+[18:59:03.855] ✅ [系统校时] 已触发 Windows 时间同步。
+[18:59:06.521] 
+✅ 设备连通 [Android]，正在测算底层硬件通信延迟...
+[18:59:06.596] ⚡ [弹道测算]: 电脑至手机单程指令耗时约 37 毫秒
+[18:59:06.811] ⏱️ [双时钟校准]: 手机与电脑时间差约 0.75 秒（电脑快于手机）
+[18:59:06.813] ℹ️ [界面补偿]: 默认关闭手机本地时钟补偿，本次仅记录时差用于复盘。
+[18:59:07.417] 
+📡 [时空同步]: 正在向阿里主服务器发送高频探测包...
+[18:59:07.632] 🔎 [对时探测] 第1次 RTT=209ms 偏移=-1096ms 源=h5api.m.taobao.com
+[18:59:07.762] 🔎 [对时探测] 第2次 RTT=129ms 偏移=-1129ms 源=h5api.m.taobao.com
+[18:59:07.903] 🔎 [对时探测] 第3次 RTT=141ms 偏移=-1125ms 源=h5api.m.taobao.com
+[18:59:07.904] 🧾 [对时样本] RTT=209ms 偏移=-1096ms | RTT=129ms 偏移=-1129ms | RTT=141ms 偏移=-1125ms
+[18:59:07.904] ⚠️ [对时告警] 综合误差补偿=-1092ms 超过阈值 [-600, +250]ms，将钳位为 -600ms（建议检查网络质量并手动微调）
+[18:59:08.026] ✅ [绝对锚定] 阿里误差: -1129ms | 硬件提前量: 37ms | 界面补偿: 0ms | 时间源: h5api.m.taobao.com
+[18:59:08.027] 🎯 [参数写入] 已应用综合误差补偿 -600 毫秒（原始 -1092 毫秒）。
+[18:59:08.691] 
+📡 [全自动侦测雷达] 启动！正在解析大麦底层数据...
+[18:59:10.232] ❌ 智能侦测失败: 未在当前页面找到 [倒计时文本节点]，请确保屏幕上有倒计时区域！
+[18:59:17.527] 
+📡 [全自动侦测雷达] 启动！正在解析大麦底层数据...
+[18:59:18.960] ❌ 智能侦测失败: 未在当前页面找到 [倒计时文本节点]，请确保屏幕上有倒计时区域！
+[18:59:50.641] 
+🚨 【系统警报】设备意外断开连接！已紧急终止任务并重置面板。
+</textarea>
+        </div>
+    </div>
+</body>
+</html>
