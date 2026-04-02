@@ -1,0 +1,10 @@
+{
+  "buildId": "20260402-133710-1a0ec92c",
+  "generatedAtIso": "2026-04-02T13:37:10+08:00",
+  "generatedAtLabel": "2026-04-02 13:37:10 (UTC+08:00)",
+  "generatedAtEpochMs": 1775108230060,
+  "gitCommitShort": "3f11baf",
+  "payloadDigest": "1a0ec92c",
+  "dataSource": "logs 报告目录 + 项目里程碑文档",
+  "versionManifestPath": "version.json"
+}

@@ -8,6 +8,7 @@ Do not push the parent `TicketSniper` repository to GitHub if you want to keep t
 ## What Is Already Prepared
 
 - `index.html` is in the repository root.
+- `version.json` is in the repository root and exposes the current build version / generation time for freshness checks.
 - Report links inside the dashboard have been rewritten for GitHub Pages.
 - Referenced report HTML files and their required static assets have been copied into `logs/`.
 - `.nojekyll` is included so GitHub Pages can serve the files directly without unwanted Jekyll processing.
